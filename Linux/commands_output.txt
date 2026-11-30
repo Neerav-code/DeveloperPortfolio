@@ -1,0 +1,59 @@
+total 80
+drwxr-x--- 11 neerav_linux neerav_linux 4096 Nov 30 04:24 .
+drwxr-xr-x  3 root         root         4096 Oct 21 18:16 ..
+-rw-------  1 neerav_linux neerav_linux 9650 Nov 28 19:18 .bash_history
+-rw-r--r--  1 neerav_linux neerav_linux  220 Oct 21 18:16 .bash_logout
+-rw-r--r--  1 neerav_linux neerav_linux 3771 Oct 21 18:16 .bashrc
+drwxr-x---  4 neerav_linux neerav_linux 4096 Oct 21 18:18 .cache
+drwxr-x---  4 neerav_linux neerav_linux 4096 Oct 26 14:10 .config
+-rw-r--r--  1 neerav_linux neerav_linux   88 Nov  3 08:18 .gitconfig
+-rw-------  1 neerav_linux neerav_linux   20 Nov  3 09:46 .lesshst
+drwx------  3 neerav_linux neerav_linux 4096 Oct 26 04:06 .local
+-rw-rw-r--  1 neerav_linux neerav_linux    0 Nov 30 04:22 .motd_shown
+-rw-r--r--  1 neerav_linux neerav_linux  807 Oct 21 18:16 .profile
+drwxr-xr-x  8 neerav_linux neerav_linux 4096 Nov 30 04:24 DeveloperPortfolio
+drwxr-xr-x  7 neerav_linux neerav_linux 4096 Oct 26 05:04 Downloads
+drwxr-xr-x  2 neerav_linux neerav_linux 4096 Oct 26 04:57 cse103_backups
+drwxr-xr-x  4 neerav_linux neerav_linux 4096 Nov  3 08:21 cse103_lab
+drwxr-xr-x  3 neerav_linux neerav_linux 4096 Nov 28 18:28 developer-portfolio
+drwxr-xr-x  2 neerav_linux neerav_linux 4096 Oct 21 18:23 example
+-rw-r--r--  1 neerav_linux neerav_linux  104 Oct 26 08:18 students.txt
+
+===== RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24152 15408 ?        Ss   04:22   0:00 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  04:22   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   04:22   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  04:22   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          44  0.0  0.1  50664 18032 ?        S<s  04:22   0:00 /usr/lib/systemd/systemd-journald
+systemd+      79  0.0  0.1  22416 14520 ?        Ss   04:22   0:00 /usr/lib/systemd/systemd-resolved
+root          87  0.0  0.1  34924 12228 ?        Ss   04:22   0:00 /usr/lib/systemd/systemd-udevd
+root         149  0.0  0.0   2888  1944 ?        Ss   04:22   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         155  0.0  0.0   4472  3164 ?        Ss   04:22   0:00 /usr/sbin/cron -f -P
+
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            5.8G     0  5.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            5.8G  4.0K  5.8G   1% /mnt/wsl
+drivers         476G  122G  354G  26% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            5.8G   40K  5.8G   1% /mnt/wslg
+none            5.8G     0  5.8G   0% /usr/lib/wsl/lib
+rootfs          5.8G  3.4M  5.8G   1% /init
+none            5.8G  552K  5.8G   1% /run
+none            5.8G     0  5.8G   0% /run/lock
+none            5.8G     0  5.8G   0% /run/shm
+none            5.8G   80K  5.8G   1% /mnt/wslg/versions.txt
+none            5.8G   80K  5.8G   1% /mnt/wslg/doc
+C:\             476G  122G  354G  26% /mnt/c
+tmpfs           5.8G     0  5.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.2G   12K  1.2G   1% /run/user/1000
+
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       582Mi        10Gi       4.1Mi       213Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
