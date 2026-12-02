@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Neerav Taneja
+Roll Number: 2601060187
+Date: Wed Dec  2 08:25:38 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: Intel(R) Core(TM) i5-14450HX
+CPU Cores: 8
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 11Gi
+Used Memory: 561Mi
+
+---------- TOP 3 PROCESSES BY CPU ----------
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     87 systemd-udevd    0.0
+    125 networkd-dispat  0.0
+
+==========================================
+Report generated successfully.
+==========================================
